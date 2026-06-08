@@ -5,6 +5,7 @@ import ReactQueryProvider from "@/providers/ReactQueryProvider";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
+import NavigatorLayout from "./NavigatorLayout";
 
 const fontIBM = IBM_Plex_Sans_Arabic({
   weight: ["400", "500", "600", "700"],
@@ -35,7 +36,9 @@ export default async function LocaleLayout({ children, params }: Props) {
     >
       <body className="min-h-full flex flex-col">
         <NextIntlClientProvider>
-          <ReactQueryProvider>{children}</ReactQueryProvider>
+          <ReactQueryProvider>
+            <NavigatorLayout>{children}</NavigatorLayout>
+          </ReactQueryProvider>
         </NextIntlClientProvider>
       </body>
     </html>

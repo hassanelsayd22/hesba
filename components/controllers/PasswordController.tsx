@@ -7,6 +7,7 @@ const PasswordController = ({
   return (
     <InputController
       {...rest}
+      type="password"
       name={name}
       label="كلمة المرور"
       labelDesc={

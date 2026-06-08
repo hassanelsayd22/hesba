@@ -6,8 +6,8 @@ import { Control, Controller } from "react-hook-form";
 import IconHolder from "../ui/IconHolder";
 
 export type InputControllerProps = {
-  name: string;
-  control: Control;
+  name?: string;
+  control: Control<any>;
   label?: string | ReactNode;
   labelDesc?: string | ReactNode;
   placeholder?: string;
