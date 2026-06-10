@@ -17,11 +17,13 @@ const NavigatorLayout = ({ children }: { children: React.ReactNode }) => {
         const user = await getUserProfile();
 
         const isAuthPage = pathname.endsWith("/login");
+        const landingPage =
+          pathname === "/" || pathname === "/en" || pathname === "/ar";
         if (user && isAuthPage) {
           router.replace("/dashboard");
           return;
         }
-        if (!user && !isAuthPage) {
+        if (!user && !isAuthPage && !landingPage) {
           router.replace("/login");
           return;
         }

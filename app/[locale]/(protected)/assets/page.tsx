@@ -32,7 +32,7 @@ const sideCards = [
 
 export default function FixedAssetsPage() {
   return (
-    <main>
+    <div>
       {/* Header */}
       <AssetsHeader />
 
@@ -66,6 +66,6 @@ export default function FixedAssetsPage() {
           ))}
         </div>
       </section>
-    </main>
+    </div>
   );
 }
